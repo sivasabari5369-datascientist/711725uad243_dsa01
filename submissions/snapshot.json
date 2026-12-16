@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T10:21:27Z",
+  "generated_at": "2026-12-16T10:29:41Z",
   "installation_id": "2aab90f3-6a0f-41b3-8ee4-d0885fcd15cb",
   "integrity_flags": [],
-  "log_head_hash": "ee2b16fadda3656df6da2d972e8bdf97e004ced3b67c2e771da021be74e20a34",
-  "log_head_seq": 87,
-  "previous_commit": "b2d95bb0fca4ae93b1715a61aa1ca359d9a2d49a",
-  "previous_snapshot_hash": "cef5c6d57cbd8a2358674e6e28a86fa2c9d9d990654a60d8d3eabc18f395c24e",
+  "log_head_hash": "ff1168d40ecd938284d31c80c151f9b28cb456d205f19ffc024cebc9759ab1bf",
+  "log_head_seq": 103,
+  "previous_commit": "54d6156cb4b77e410f703a39e566db1fdd97fd2c",
+  "previous_snapshot_hash": "513ee746dab6fb63a2517c3dd4445beee75d57dc0bf7579358f390afc9db043d",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "84c79d93-1fd2-42d9-8f62-7a201dc82358",
+  "snapshot_id": "059c6481-7a7f-4d19-a0db-e3ddf44be3bd",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,10 @@
       {
         "earned_at": "2026-12-16T07:39:10Z",
         "id": "independent_thinker"
+      },
+      {
+        "earned_at": "2026-12-16T10:21:57Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -469,7 +473,7 @@
         "activities": [
           {
             "activity_id": "m5-base-case",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -532,7 +536,7 @@
           },
           {
             "activity_id": "m5-match-tree-words",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 4,
               "score": 4
@@ -541,7 +545,7 @@
           },
           {
             "activity_id": "m5-max-depth",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 2,
               "score": 2
@@ -568,7 +572,7 @@
           },
           {
             "activity_id": "m5-predict-countdown",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -577,7 +581,7 @@
           },
           {
             "activity_id": "m5-predict-fib",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -586,7 +590,7 @@
           },
           {
             "activity_id": "m5-predict-unwind",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -595,7 +599,7 @@
           },
           {
             "activity_id": "m5-tree-depth",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -605,7 +609,10 @@
         ],
         "activities_passed": 13,
         "activities_total": 16,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 7000
+        },
         "module_id": "m5-recursion-trees-grids"
       },
       {
@@ -719,7 +726,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 378
+    "xp_total": 382
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
