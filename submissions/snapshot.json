@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T10:36:46Z",
+  "generated_at": "2026-12-16T10:37:22Z",
   "installation_id": "2aab90f3-6a0f-41b3-8ee4-d0885fcd15cb",
   "integrity_flags": [],
-  "log_head_hash": "e7dfc429aa18fd916a170bd62f768e35ac2cf3f81e449ee8125827d2b9fe00c9",
-  "log_head_seq": 111,
-  "previous_commit": "2ae67a6d1efefacc75df7d68aae081e5fca1d8c2",
-  "previous_snapshot_hash": "3cc7f1aab0fa2c9304d9e94378c6b138d5eaf289c095c2d83bed484fadf61610",
+  "log_head_hash": "0ee1647bf3a8f30fc9415224616ea295a16109ffaeca5bf57337e98db2774bfc",
+  "log_head_seq": 112,
+  "previous_commit": "3bc718d3aa4dd56634cb63644820ead72b7f9d43",
+  "previous_snapshot_hash": "d4bccb19db4c81d9506ba8b85ee87bde0b8a2540f3ff1e51702f9f2c3d40f3fe",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "ca5573b7-11f2-44be-8c69-84e82b3dbb05",
+  "snapshot_id": "4065291b-bb55-4c0d-8cfd-da402ddcb7a5",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -700,9 +700,12 @@
           },
           {
             "activity_id": "m6-two-sum",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-valid-anagram",
@@ -741,13 +744,13 @@
             "passed": true
           }
         ],
-        "activities_passed": 7,
+        "activities_passed": 8,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 417
+    "xp_total": 422
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
@@ -773,6 +776,7 @@
     "work/m5-recursion-trees-grids/m5-max-depth.py",
     "work/m5-recursion-trees-grids/m5-power-of-two.py",
     "work/m6-revision-lab/m6-search-insert.py",
+    "work/m6-revision-lab/m6-two-sum.py",
     "work/m6-revision-lab/m6-valid-anagram.py"
   ]
 }
